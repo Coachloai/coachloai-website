@@ -1,0 +1,17 @@
+
+# Secrets hygiene (security audit 2026-12-18): keep local secrets and signing material out of git.
+# Tracked files are unaffected; this only stops new ones being added by accident.
+.env
+.env.local
+.env.*.local
+*.pem
+*.p8
+*.p12
+*.key
+*.jks
+*.keystore
+!debug.keystore
+*serviceAccount*.json
+*firebase-adminsdk*.json
+supabase/.temp/
+

@@ -1,5 +1,22 @@
 [
   {
+    "slug": "cortisol-belly",
+    "title": "What is cortisol belly, and how do I get rid of it?",
+    "primary_keyword": "cortisol belly",
+    "secondary_keywords": [
+      "how to get rid of cortisol belly",
+      "is cortisol belly real",
+      "stress belly fat",
+      "cortisol and weight gain",
+      "do cortisol supplements work"
+    ],
+    "audience": "men and women 38–55, Suffolk and Essex",
+    "published": "2026-12-28",
+    "updated": "2026-12-28",
+    "status": "live",
+    "refresh_note": "New 28 Dec 2026. Top UK results are pharmacy guides, magazines and US health sites that either sell cortisol as the whole story or dismiss it as a social-media myth; this says plainly it's half real (citing the 2017 UCL hair-cortisol study, which could not show cause), that the damage is what stress does to eating times, sleep, alcohol and training, flags Cushing's syndrome for the GP, and gives three structural fixes with no supplements."
+  },
+  {
     "slug": "why-do-i-gain-weight-at-the-weekend",
     "title": "Why do I gain weight at the weekend?",
     "primary_keyword": "why do I gain weight at the weekend",
@@ -97,8 +114,8 @@
     ],
     "audience": "men and women 38–55, Suffolk and Essex",
     "published": "2026-11-28",
-    "updated": "2026-12-07",
+    "updated": "2026-12-28",
     "status": "live",
-    "refresh_note": "Seed article written by hand as the voice reference (28 Nov 2026). 28 Nov 2026: 'Read next' placeholder replaced with a link to how-to-reduce-visceral-fat; body unchanged (published today, nothing out of date). 7 Dec 2026: body links added to how-to-lose-menopause-belly-fat (perimenopause point) and strength-training-over-40 (muscle section); strength article added to 'Read next'; visible Updated date bumped."
+    "refresh_note": "Seed article written by hand as the voice reference (28 Nov 2026). 28 Nov 2026: 'Read next' placeholder replaced with a link to how-to-reduce-visceral-fat; body unchanged (published today, nothing out of date). 7 Dec 2026: body links added to how-to-lose-menopause-belly-fat (perimenopause point) and strength-training-over-40 (muscle section); strength article added to 'Read next'; visible Updated date bumped. 28 Dec 2026: re-searched — top UK/US plateau-after-40 results now name thyroid testing; added a short paragraph on ruling out an underactive thyroid with the GP; body links added to cortisol-belly (cortisol point) and why-do-i-gain-weight-at-the-weekend (weekend section); cortisol-belly added to 'Read next'; guarantee line set to the exact VOICE.md quote; visible Updated date bumped."
   }
 ]
